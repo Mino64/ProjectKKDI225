@@ -1,9 +1,8 @@
-using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 
-public class RotationPuzzle : MonoBehaviour
+public class RotationPuzzle : Puzzle
 {
     [SerializeField] private PuzzleFocus            _focus;
     [SerializeField] private RotatingPiece[]        _pieces;
@@ -16,11 +15,7 @@ public class RotationPuzzle : MonoBehaviour
     [SerializeField] private bool                   _shuffleOnStart;
     [SerializeField] private bool                   _resetOnFocusExit;
 
-    public bool IsSolved { get; private set; }
-
-    public event Action OnSolved;
-
-    void Start()
+    private void Start()
     {
         for (int i = 0; i < _pieces.Length; ++i)
         {
@@ -38,7 +33,7 @@ public class RotationPuzzle : MonoBehaviour
         }
     }
 
-    void OnDestroy()
+    private void OnDestroy()
     {
         foreach (RotatingPiece piece in _pieces)
         {
@@ -113,9 +108,7 @@ public class RotationPuzzle : MonoBehaviour
         if (IsSolved || !IsSolutionReached())
             return;
 
-        IsSolved = true;
-
-        OnSolved?.Invoke();
+        MarkSolved();
     }
 
 }

@@ -22,7 +22,7 @@ MonoBehaviour:
   singleInteraction: 0
   autoInteract: 0
   requirements:
-  - {fileID: 11400000, guid: 160c7be701b2f16418c8b86fc0493161, type: 2}
+  - {fileID: 11400000, guid: dd7457e3c0f19e1479c1c92d7e7436b6, type: 2}
   wrongRequirements: []
   interactionMessages:
   - Push
