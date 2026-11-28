@@ -1531,7 +1531,6 @@ Transform:
   - {fileID: 369102620}
   - {fileID: 1827797394}
   - {fileID: 2144803714}
-  - {fileID: 543450653704973671}
   - {fileID: 1083696116}
   - {fileID: 695611644}
   - {fileID: 404028687}
@@ -11401,6 +11400,84 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 03f787786da3d6d488d7a1442b910853, type: 3}
+--- !u!1 &1438702665
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1438702666}
+  - component: {fileID: 1438702668}
+  - component: {fileID: 1438702667}
+  m_Layer: 0
+  m_Name: PuzzleLogic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1438702666
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438702665}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 21.539658, y: 2.2855892, z: -5.3519998}
+  m_LocalScale: {x: 0.69, y: 0.69, z: 0.69}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 543450653704973671}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1438702667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438702665}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f6aa76ad95a11ab8805b864219177d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotationPuzzle
+  _focus: {fileID: 1438702668}
+  _pieces:
+  - {fileID: 7178114113316243365}
+  - {fileID: 2050809773599878452}
+  - {fileID: 9014776604979308832}
+  _clickAction: {fileID: 3001919216989983466, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  _pointAction: {fileID: -1654692200621890270, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  _clickMask:
+    serializedVersion: 2
+    m_Bits: 4
+  _maxClickDistance: 10
+  _alternateDirections: 1
+  _shuffleOnStart: 1
+  _resetOnFocusExit: 1
+--- !u!114 &1438702668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438702665}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ab94d5012f4e4799b24ebd2e823fa9b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleFocus
+  _trigger: {fileID: 8894691112861906320}
+  _focusPoint: {fileID: 1694662344}
+  _exitButton: {fileID: 1058122281}
+  _movement: {fileID: 9155994288462565735}
+  _camera: {fileID: 3456984984154330370}
+  _exitAction: {fileID: -3358212541471239863, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  _transitionDuration: 0.6
 --- !u!1001 &1440043935
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17274,12 +17351,13 @@ GameObject:
   - component: {fileID: 1398618388151420692}
   - component: {fileID: 2050809773599878451}
   - component: {fileID: 1079662025168148142}
+  - component: {fileID: 2050809773599878452}
   m_Layer: 0
-  m_Name: Cube.008
+  m_Name: MiddleRotator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!1001 &307642639258017375
 PrefabInstance:
@@ -17480,7 +17558,7 @@ Transform:
   m_GameObject: {fileID: 919132149183526877}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -24.349998, y: -4.96, z: 1.5669398}
+  m_LocalPosition: {x: -25.285658, y: 13.678411, z: -7.5400004}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -17493,7 +17571,8 @@ Transform:
   - {fileID: 3551520506257440498}
   - {fileID: 973252635087656205}
   - {fileID: 1694662344}
-  m_Father: {fileID: 223223792}
+  - {fileID: 1438702666}
+  m_Father: {fileID: 4907932847342877677}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &598476942791223369
 MeshRenderer:
@@ -17668,9 +17747,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 543450653704973671}
-  - component: {fileID: 919132149183526880}
-  - component: {fileID: 919132149183526879}
-  - component: {fileID: 919132149183526878}
   m_Layer: 0
   m_Name: PuzzleCilindroBem
   m_TagString: Untagged
@@ -17678,59 +17754,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
   m_IsActive: 1
---- !u!114 &919132149183526878
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 919132149183526877}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 90187edd6ec0da7488dbf9ea5ec1885a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Interactive
-  _interactiveData: {fileID: 11400000, guid: ed6d3a278eaa785298f7406436510259, type: 2}
---- !u!114 &919132149183526879
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 919132149183526877}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ab94d5012f4e4799b24ebd2e823fa9b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PuzzleFocus
-  _trigger: {fileID: 919132149183526878}
-  _focusPoint: {fileID: 1694662344}
-  _exitButton: {fileID: 1058122281}
-  _movement: {fileID: 9155994288462565735}
-  _camera: {fileID: 3456984984154330370}
-  _exitAction: {fileID: -3358212541471239863, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  _transitionDuration: 0.6
---- !u!65 &919132149183526880
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 919132149183526877}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.6704941, y: 1.4766827, z: 0.65264463}
-  m_Center: {x: 15.421671, y: 3.098341, z: -1.3336775}
 --- !u!23 &941461004058376952
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -19004,6 +19027,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 281855664390147675}
   m_Mesh: {fileID: 8552134717624371188, guid: 086d9480747413146bebc8c0d1070439, type: 3}
+--- !u!114 &2050809773599878452
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 281855664390147675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0e7b8a9f500766d79361516599e0e5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotatingPiece
+  _localAxis: {x: 0, y: 1, z: 0}
+  _stepAngle: 45
+  _rotateDuration: 0.25
+  _solutionStep: 0
 --- !u!33 &2077535993364006627
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -19560,8 +19599,10 @@ GameObject:
   - component: {fileID: 5801172155403444250}
   - component: {fileID: 5050361424250380572}
   - component: {fileID: 3720538679376487017}
-  m_Layer: 0
-  m_Name: Cylinder.021
+  - component: {fileID: 5801172155403444251}
+  - component: {fileID: 5801172155403444252}
+  m_Layer: 2
+  m_Name: MiddleButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20700,6 +20741,7 @@ Transform:
   - {fileID: 2006559891}
   - {fileID: 1440043938}
   - {fileID: 1281094849}
+  - {fileID: 543450653704973671}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4960185281667060445
@@ -21258,7 +21300,7 @@ Transform:
   m_GameObject: {fileID: 4871560234777936149}
   serializedVersion: 2
   m_LocalRotation: {x: -0.3988265, y: -0.1322766, z: -0.26174912, w: 0.8688658}
-  m_LocalPosition: {x: 24.100445, y: 2.3914394, z: 0.74058187}
+  m_LocalPosition: {x: 24.161, y: 2.3914394, z: 0.669}
   m_LocalScale: {x: 0.68999994, y: 0.35391256, z: 0.69000006}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -21321,7 +21363,7 @@ GameObject:
   - component: {fileID: 745443039477219188}
   - component: {fileID: 6979220930501845198}
   m_Layer: 0
-  m_Name: Cylinder.020
+  m_Name: cylinder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21407,6 +21449,40 @@ Transform:
   m_Children: []
   m_Father: {fileID: 543450653704973671}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &5801172155403444251
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3159218860398542970}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0.0011267214, y: 0.012463052, z: -0.00028376243}
+--- !u!114 &5801172155403444252
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3159218860398542970}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32af04b1c238db391b66b4716623ac88, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleClickTarget
+  _piece: {fileID: 2050809773599878452}
 --- !u!65 &5824917587219557225
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -21671,8 +21747,10 @@ GameObject:
   - component: {fileID: 973252635087656205}
   - component: {fileID: 6970644045072448205}
   - component: {fileID: 4609719360979466946}
-  m_Layer: 0
-  m_Name: Cylinder.023
+  - component: {fileID: 6970644045072448206}
+  - component: {fileID: 6970644045072448207}
+  m_Layer: 2
+  m_Name: LowButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22085,6 +22163,40 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6122685899866860059}
   m_Mesh: {fileID: -1982877014985498672, guid: 086d9480747413146bebc8c0d1070439, type: 3}
+--- !u!65 &6970644045072448206
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6122685899866860059}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0.0011305361, y: 0.012463052, z: -0.00029139183}
+--- !u!114 &6970644045072448207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6122685899866860059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32af04b1c238db391b66b4716623ac88, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleClickTarget
+  _piece: {fileID: 9014776604979308832}
 --- !u!23 &6979220930501845198
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -22225,13 +22337,30 @@ GameObject:
   - component: {fileID: 4418473098097860556}
   - component: {fileID: 215592838988172915}
   - component: {fileID: 1558643248434463137}
+  - component: {fileID: 7178114113316243365}
   m_Layer: 0
-  m_Name: Cube.009
+  m_Name: TopRotator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &7178114113316243365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7178114113316243364}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0e7b8a9f500766d79361516599e0e5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotatingPiece
+  _localAxis: {x: 0, y: 1, z: 0}
+  _stepAngle: 45
+  _rotateDuration: 0.25
+  _solutionStep: 0
 --- !u!4 &7242410855602029503
 Transform:
   m_ObjectHideFlags: 0
@@ -22540,8 +22669,10 @@ GameObject:
   - component: {fileID: 3551520506257440498}
   - component: {fileID: 7276209754423146346}
   - component: {fileID: 8576890518186182641}
-  m_Layer: 0
-  m_Name: Cylinder.022
+  - component: {fileID: 8576890518186182642}
+  - component: {fileID: 8576890518186182643}
+  m_Layer: 2
+  m_Name: TopButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22913,8 +23044,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.913372, y: 1.8624964, z: 1.6997966}
-  m_Center: {x: -0.037984848, y: 0.4312482, z: 0.0043848157}
+  m_Size: {x: 1.2563897, y: 0.40851954, z: 1.2487338}
+  m_Center: {x: 0.05, y: 1.1582367, z: 0.02}
 --- !u!114 &7914189270332595029
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23509,6 +23640,40 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &8576890518186182642
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7496023505376705941}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0.0011286287, y: 0.012463052, z: -0.00028376243}
+--- !u!114 &8576890518186182643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7496023505376705941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32af04b1c238db391b66b4716623ac88, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleClickTarget
+  _piece: {fileID: 7178114113316243365}
 --- !u!23 &8601982100883227668
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -23700,8 +23865,10 @@ GameObject:
   - component: {fileID: 7129599249399380301}
   - component: {fileID: 8894691112861906318}
   - component: {fileID: 6745302439317916995}
+  - component: {fileID: 8894691112861906320}
+  - component: {fileID: 8894691112861906319}
   m_Layer: 0
-  m_Name: Cube.006
+  m_Name: BoxCollision
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23810,6 +23977,40 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8757042445878307304}
   m_Mesh: {fileID: -2228417370725966487, guid: 086d9480747413146bebc8c0d1070439, type: 3}
+--- !u!65 &8894691112861906319
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8757042445878307304}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 2, z: 2.3884492}
+  m_Center: {x: 8.870471e-10, y: 0, z: -0.19422503}
+--- !u!114 &8894691112861906320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8757042445878307304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90187edd6ec0da7488dbf9ea5ec1885a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Interactive
+  _interactiveData: {fileID: 11400000, guid: ed6d3a278eaa785298f7406436510259, type: 2}
 --- !u!33 &8900934283153324790
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -23922,13 +24123,30 @@ GameObject:
   - component: {fileID: 5949365508547236193}
   - component: {fileID: 1703912659491946597}
   - component: {fileID: 8102382928142751031}
+  - component: {fileID: 9014776604979308832}
   m_Layer: 0
-  m_Name: Cube.007
+  m_Name: LowRotator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &9014776604979308832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9014776604979308831}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0e7b8a9f500766d79361516599e0e5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotatingPiece
+  _localAxis: {x: 0, y: 1, z: 0}
+  _stepAngle: 45
+  _rotateDuration: 0.25
+  _solutionStep: 0
 --- !u!4 &9020000663568777136
 Transform:
   m_ObjectHideFlags: 0
@@ -24202,6 +24420,7 @@ SceneRoots:
   - {fileID: 282457358}
   - {fileID: 1207218987}
   - {fileID: 936515375}
+  - {fileID: 404164848}
   - {fileID: 6461848485682210269}
   - {fileID: 1917236654}
   - {fileID: 133607676}
@@ -24213,7 +24432,6 @@ SceneRoots:
   - {fileID: 7242410855602029503}
   - {fileID: 1965856250}
   - {fileID: 223223792}
-  - {fileID: 404164848}
   - {fileID: 1954762917}
   - {fileID: 1833060412}
   - {fileID: 1114112131}

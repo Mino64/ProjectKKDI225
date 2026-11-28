@@ -227,9 +227,6 @@ public class Interactive : MonoBehaviour
         {
             ++_interactionCount;
 
-            if (interactiveData.singleInteraction)
-                Disable();
-
             DoInteractionSteps();
         }
     }
@@ -239,7 +236,12 @@ public class Interactive : MonoBehaviour
         Interactive requirement = _inventory.GetSelectedItem();
 
         if (!requirement.interactiveData.keepAfterUse)
+        {
             _inventory.Remove(requirement);
+
+            if (requirement.interactiveData.singleInteraction)
+                _interactionManager.UnregisterInteractive(requirement);
+        }
 
         requirement.transform.SetParent(transform);
         requirement.TriggerAnimation(_interactionManager.interactAnimationTrigger, requirement.OnInteract, requirement.interactiveData.keepAfterUse, requirement.interactiveData.singleInteraction);
@@ -300,13 +302,13 @@ public class Interactive : MonoBehaviour
 
     private void DoInteractionSteps()
     {
+        if (interactiveData.interactionFeedback.Length > 0)
+            OnInteractionFeedback?.Invoke(interactiveData.interactionFeedback);
+
         if (interactiveData.singleInteraction)
             Disable();
 
         TriggerAnimation(_interactionManager.interactAnimationTrigger, OnInteract, false, interactiveData.singleInteraction);
-
-        if (interactiveData.interactionFeedback.Length > 0)
-            OnInteractionFeedback?.Invoke(interactiveData.interactionFeedback);
 
         PropagateInteraction();
     }

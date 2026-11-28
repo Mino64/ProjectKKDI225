@@ -34,6 +34,7 @@ public class InteractionManager : MonoBehaviour
     [field: SerializeField] public string interactAnimationTrigger  { get; private set; }
 
     private UIManager           _uiManager;
+    private PlayerMovement      _playerMovement;
     private PlayerInteraction   _playerInteraction;
     private List<Interactive>   _interactives;
 
@@ -55,6 +56,7 @@ public class InteractionManager : MonoBehaviour
         InitUI();
         InitInventory();
         InitInteraction();
+        InitPlayerMovement();
         InitInputManager();
     }
 
@@ -134,11 +136,16 @@ public class InteractionManager : MonoBehaviour
         }
     }
 
+    private void InitPlayerMovement()
+    {
+        _playerMovement = FindAnyObjectByType<PlayerMovement>();
+        _playerMovement.Init();
+    }
+
     private void InitInputManager()
     {
-        PlayerMovement playerMovement = FindAnyObjectByType<PlayerMovement>();
-
-        FindAnyObjectByType<InputManager>().Init(playerMovement, _playerInteraction, inventory, _uiManager);
+        InputManager inputManager = FindAnyObjectByType<InputManager>();
+        inputManager.Init(_playerMovement, _playerInteraction, inventory, _uiManager);
     }
 
     public void RegisterInteractive(Interactive interactive)

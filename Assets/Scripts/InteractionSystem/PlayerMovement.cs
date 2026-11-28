@@ -20,7 +20,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector3             _velocityHor;
     private Vector3             _velocityVer;
 
-    void Start()
+    public void Init()
     {
         _controller = GetComponent<CharacterController>();
         _head       = GetComponentInChildren<Camera>().transform;
