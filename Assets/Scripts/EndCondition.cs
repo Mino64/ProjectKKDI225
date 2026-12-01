@@ -1,14 +1,11 @@
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class EndCondition : MonoBehaviour
 {
-    [SerializeField] private Interactive[]  _syringes;
-    [SerializeField] private Interactive[]  _targets;
-    [SerializeField] private int            _sceneIndex = 2;
-    [SerializeField] private float          _delay = 1f;
+    [SerializeField] private Interactive[]          _syringes;
+    [SerializeField] private Interactive[]          _targets;
+    [SerializeField] private TempLiquidPuzzlrButton      _button;
 
     private HashSet<Interactive> _placed = new HashSet<Interactive>();
 
@@ -26,7 +23,7 @@ public class EndCondition : MonoBehaviour
         _placed.Add(syringe);
 
         if (_placed.Count == _syringes.Length)
-            StartCoroutine(LoadCredits());
+            _button.Unlock();
     }
 
     private bool IsOnTarget(Interactive syringe)
@@ -38,16 +35,6 @@ public class EndCondition : MonoBehaviour
         }
 
         return false;
-    }
-
-    private IEnumerator LoadCredits()
-    {
-        yield return new WaitForSeconds(_delay);
-
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible   = true;
-
-        SceneManager.LoadScene(_sceneIndex);
     }
 
 }

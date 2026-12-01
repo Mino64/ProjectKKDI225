@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2da79969b3ffb2c4f8817f9c07bf0d0c, type: 3}
-  m_Name: SeryngueDoor
-  m_EditorClassIdentifier: Assembly-CSharp::InteractiveData
+  m_Name: DoorButtonSyringeDoor
+  m_EditorClassIdentifier: 
   isEnabled: 1
-  type: 2
+  type: 1
   inventoryName: 
   inventoryIcon: {fileID: 0}
   pickFeedback: 
@@ -22,8 +22,9 @@ MonoBehaviour:
   singleInteraction: 0
   autoInteract: 0
   requirements:
-  - {fileID: 11400000, guid: eb7d12f2c6b5f8045ac2d75c68c77fb0, type: 2}
+  - {fileID: 11400000, guid: 3b1fd5d3d74b37b9a9476bdb1f688741, type: 2}
   wrongRequirements: []
-  interactionMessages: []
-  requirementsFeedback: 
+  interactionMessages:
+  - Push
+  requirementsFeedback: It needs power.
   interactionFeedback: 
