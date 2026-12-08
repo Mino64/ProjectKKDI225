@@ -1410,6 +1410,27 @@ MonoBehaviour:
   - {fileID: 290865833}
   _unlocks:
   - {fileID: 8894691112861906320}
+--- !u!114 &122675927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122675924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e167e46c0e1c3c24ab0b4fc911f284ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldClickSoundTarget
+  clickClip: {fileID: 8300000, guid: cc7ce0ba744356744bab69bfe8bc511f, type: 3}
+  volume: 1
+  cam: {fileID: 0}
+  maxDistance: 100
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  ignoreWhileCursorLocked: 1
+  debugLog: 1
 --- !u!1 &133607675
 GameObject:
   m_ObjectHideFlags: 0
@@ -1926,6 +1947,27 @@ MonoBehaviour:
   - {fileID: 650925657}
   - {fileID: 1916964477}
   - {fileID: 2022469080}
+--- !u!114 &179632588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 179632585}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e167e46c0e1c3c24ab0b4fc911f284ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldClickSoundTarget
+  clickClip: {fileID: 8300000, guid: cc7ce0ba744356744bab69bfe8bc511f, type: 3}
+  volume: 1
+  cam: {fileID: 0}
+  maxDistance: 100
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  ignoreWhileCursorLocked: 1
+  debugLog: 1
 --- !u!1 &216778178
 GameObject:
   m_ObjectHideFlags: 0
@@ -8423,6 +8465,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7312323035600441655, guid: 213ed1bd2ad6d064ba8991687b26c12c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 179632587}
+    - targetCorrespondingSourceObject: {fileID: 7312323035600441655, guid: 213ed1bd2ad6d064ba8991687b26c12c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 179632588}
   m_SourcePrefab: {fileID: 100100000, guid: 213ed1bd2ad6d064ba8991687b26c12c, type: 3}
 --- !u!1 &1066340797 stripped
 GameObject:
@@ -9492,6 +9537,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7312323035600441655, guid: 213ed1bd2ad6d064ba8991687b26c12c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 122675926}
+    - targetCorrespondingSourceObject: {fileID: 7312323035600441655, guid: 213ed1bd2ad6d064ba8991687b26c12c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 122675927}
+    - targetCorrespondingSourceObject: {fileID: 8077668042359171972, guid: 213ed1bd2ad6d064ba8991687b26c12c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1938840733}
   m_SourcePrefab: {fileID: 100100000, guid: 213ed1bd2ad6d064ba8991687b26c12c, type: 3}
 --- !u!1001 &1146447456
 PrefabInstance:
@@ -16277,6 +16328,32 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8076416972446299057, guid: 213ed1bd2ad6d064ba8991687b26c12c, type: 3}
   m_PrefabInstance: {fileID: 3324972102982194927}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1938840729 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8077668042359171972, guid: 213ed1bd2ad6d064ba8991687b26c12c, type: 3}
+  m_PrefabInstance: {fileID: 1130303235}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1938840733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1938840729}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e167e46c0e1c3c24ab0b4fc911f284ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldClickSoundTarget
+  clickClip: {fileID: 8300000, guid: cc7ce0ba744356744bab69bfe8bc511f, type: 3}
+  volume: 0.05
+  cam: {fileID: 0}
+  maxDistance: 100
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  ignoreWhileCursorLocked: 1
+  debugLog: 1
 --- !u!1 &1941576621
 GameObject:
   m_ObjectHideFlags: 0
@@ -20899,6 +20976,7 @@ GameObject:
   - component: {fileID: 9203870080435089962}
   - component: {fileID: 9203870080435089960}
   - component: {fileID: 9203870080435089961}
+  - component: {fileID: 9203870080435089963}
   m_Layer: 2
   m_Name: LargeRing
   m_TagString: Untagged
@@ -21238,6 +21316,7 @@ GameObject:
   - component: {fileID: 3720538679376487017}
   - component: {fileID: 5801172155403444251}
   - component: {fileID: 5801172155403444252}
+  - component: {fileID: 5801172155403444253}
   m_Layer: 2
   m_Name: MiddleButton
   m_TagString: Untagged
@@ -23414,6 +23493,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleClickTarget
   _piece: {fileID: 2050809773599878452}
+--- !u!114 &5801172155403444253
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3159218860398542970}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e167e46c0e1c3c24ab0b4fc911f284ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldClickSoundTarget
+  clickClip: {fileID: 8300000, guid: cc7ce0ba744356744bab69bfe8bc511f, type: 3}
+  volume: 0.05
+  cam: {fileID: 0}
+  maxDistance: 100
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  ignoreWhileCursorLocked: 1
+  debugLog: 1
 --- !u!65 &5824917587219557225
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -23695,6 +23795,7 @@ GameObject:
   - component: {fileID: 4609719360979466946}
   - component: {fileID: 6970644045072448206}
   - component: {fileID: 6970644045072448207}
+  - component: {fileID: 6970644045072448208}
   m_Layer: 2
   m_Name: LowButton
   m_TagString: Untagged
@@ -24225,6 +24326,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleClickTarget
   _piece: {fileID: 9014776604979308832}
+--- !u!114 &6970644045072448208
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6122685899866860059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e167e46c0e1c3c24ab0b4fc911f284ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldClickSoundTarget
+  clickClip: {fileID: 8300000, guid: cc7ce0ba744356744bab69bfe8bc511f, type: 3}
+  volume: 0.05
+  cam: {fileID: 0}
+  maxDistance: 100
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  ignoreWhileCursorLocked: 1
+  debugLog: 1
 --- !u!23 &6979220930501845198
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -24799,6 +24921,7 @@ GameObject:
   - component: {fileID: 8576890518186182641}
   - component: {fileID: 8576890518186182642}
   - component: {fileID: 8576890518186182643}
+  - component: {fileID: 8576890518186182644}
   m_Layer: 2
   m_Name: TopButton
   m_TagString: Untagged
@@ -25817,6 +25940,7 @@ GameObject:
   - component: {fileID: 8513859187384528882}
   - component: {fileID: 8513859187384528881}
   - component: {fileID: 8513859187384528880}
+  - component: {fileID: 8513859187384528883}
   m_Layer: 2
   m_Name: MediumRIng
   m_TagString: Untagged
@@ -25875,6 +25999,27 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7387706064836869012, guid: 4ee82af696b31174388e269e507ab62c, type: 3}
+--- !u!114 &8513859187384528883
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8513859187384528879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e167e46c0e1c3c24ab0b4fc911f284ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldClickSoundTarget
+  clickClip: {fileID: 8300000, guid: cc7ce0ba744356744bab69bfe8bc511f, type: 3}
+  volume: 0.05
+  cam: {fileID: 0}
+  maxDistance: 100
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  ignoreWhileCursorLocked: 1
+  debugLog: 1
 --- !u!23 &8576890518186182641
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -25959,6 +26104,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleClickTarget
   _piece: {fileID: 7178114113316243365}
+--- !u!114 &8576890518186182644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7496023505376705941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e167e46c0e1c3c24ab0b4fc911f284ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldClickSoundTarget
+  clickClip: {fileID: 8300000, guid: cc7ce0ba744356744bab69bfe8bc511f, type: 3}
+  volume: 0.05
+  cam: {fileID: 0}
+  maxDistance: 100
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  ignoreWhileCursorLocked: 1
+  debugLog: 1
 --- !u!23 &8601982100883227668
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -26081,6 +26247,7 @@ GameObject:
   - component: {fileID: 8700725330199292365}
   - component: {fileID: 8700725330199292364}
   - component: {fileID: 8700725330199292363}
+  - component: {fileID: 8700725330199292366}
   m_Layer: 2
   m_Name: SmallRing
   m_TagString: Untagged
@@ -26139,6 +26306,27 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 6239881831769578202, guid: 4ee82af696b31174388e269e507ab62c, type: 3}
+--- !u!114 &8700725330199292366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8700725330199292362}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e167e46c0e1c3c24ab0b4fc911f284ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldClickSoundTarget
+  clickClip: {fileID: 8300000, guid: cc7ce0ba744356744bab69bfe8bc511f, type: 3}
+  volume: 0.05
+  cam: {fileID: 0}
+  maxDistance: 100
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  ignoreWhileCursorLocked: 1
+  debugLog: 1
 --- !u!1 &8757042445878307304
 GameObject:
   m_ObjectHideFlags: 0
@@ -26818,6 +27006,27 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8691780276856062721, guid: 4ee82af696b31174388e269e507ab62c, type: 3}
+--- !u!114 &9203870080435089963
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2490194675482962378}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e167e46c0e1c3c24ab0b4fc911f284ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldClickSoundTarget
+  clickClip: {fileID: 8300000, guid: cc7ce0ba744356744bab69bfe8bc511f, type: 3}
+  volume: 0.05
+  cam: {fileID: 0}
+  maxDistance: 100
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  ignoreWhileCursorLocked: 1
+  debugLog: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

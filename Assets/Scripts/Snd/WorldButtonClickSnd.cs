@@ -1,39 +1,87 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
+#if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
+#endif
 
-
-[RequireComponent(typeof(Collider))]
-public class WorldButtonClickSound : MonoBehaviour
+/// <summary>
+/// Plays a click sound when the player left-clicks THIS 3D object (or any of its children).
+/// It does not depend on any other script, so it works for any clickable 3D button.
+/// Add it to the object that has the Collider (the red square), assign a clip.
+/// </summary>
+public class WorldClickSoundTarget : MonoBehaviour
 {
-    [SerializeField] private PuzzleFocus            _focus;
-    [SerializeField] private InputActionReference   _clickAction;
-    [SerializeField] private InputActionReference   _pointAction;
-    [SerializeField] private LayerMask              _clickMask = ~0;
-    [SerializeField] private float                  _maxClickDistance = 10f;
+    [Header("Sound")]
+    [SerializeField] private AudioClip clickClip;
+    [Range(0f, 1f)]
+    [SerializeField] private float volume = 1f;
 
-    private Collider    _collider;
-    private bool        _hasPlayed;
+    [Header("Detection")]
+    [Tooltip("Leave empty to use Camera.main.")]
+    [SerializeField] private Camera cam;
+    [SerializeField] private float maxDistance = 100f;
+    [SerializeField] private LayerMask layerMask = ~0;
+    [Tooltip("Ignore clicks while the cursor is locked (normal first-person play).")]
+    [SerializeField] private bool ignoreWhileCursorLocked = true;
 
-    void Awake()
+    [Header("Debug")]
+    [SerializeField] private bool debugLog = true;
+
+    private void Start()
     {
-        _collider = GetComponent<Collider>();
+        if (debugLog)
+            Debug.Log($"[WorldClickSound] Listening on '{name}'. Clip assigned: {clickClip != null}", this);
     }
 
-    void Update()
+    private void Update()
     {
-        if (_hasPlayed || !_focus.IsFocused || !_clickAction.action.WasPressedThisFrame())
-            return;
+        if (!MousePressedThisFrame()) return;
+        if (ignoreWhileCursorLocked && Cursor.lockState == CursorLockMode.Locked) return;
+        if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return;
 
-        if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
-            return;
-
-        Ray ray = _focus.Cam.ScreenPointToRay(_pointAction.action.ReadValue<Vector2>());
-
-        if (Physics.Raycast(ray, out RaycastHit hit, _maxClickDistance, _clickMask, QueryTriggerInteraction.Ignore) && hit.collider == _collider)
+        Camera c = cam != null ? cam : Camera.main;
+        if (c == null)
         {
-            _hasPlayed = true;   // the original script ignores further clicks once loading starts
-            GlobalButtonClickSound.Play();
+            if (debugLog) Debug.LogWarning("[WorldClickSound] No camera found.", this);
+            return;
         }
+
+        Ray ray = c.ScreenPointToRay(GetMousePosition());
+        RaycastHit[] hits = Physics.RaycastAll(ray, maxDistance, layerMask, QueryTriggerInteraction.Collide);
+        if (hits.Length == 0) return;
+
+        // Only the closest thing under the mouse counts, so objects behind walls stay silent.
+        RaycastHit nearest = hits[0];
+        for (int i = 1; i < hits.Length; i++)
+            if (hits[i].distance < nearest.distance) nearest = hits[i];
+
+        if (!nearest.collider.transform.IsChildOf(transform)) return;
+
+        if (clickClip == null)
+        {
+            if (debugLog) Debug.LogWarning("[WorldClickSound] No click clip assigned.", this);
+            return;
+        }
+
+        if (debugLog) Debug.Log($"[WorldClickSound] Playing click for '{name}'.", this);
+        AudioSource.PlayClipAtPoint(clickClip, c.transform.position, volume);
+    }
+
+    private static bool MousePressedThisFrame()
+    {
+#if ENABLE_INPUT_SYSTEM
+        return Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame;
+#else
+        return Input.GetMouseButtonDown(0);
+#endif
+    }
+
+    private static Vector2 GetMousePosition()
+    {
+#if ENABLE_INPUT_SYSTEM
+        return Mouse.current != null ? Mouse.current.position.ReadValue() : Vector2.zero;
+#else
+        return Input.mousePosition;
+#endif
     }
 }
