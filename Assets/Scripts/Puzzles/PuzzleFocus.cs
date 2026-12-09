@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
-public class PuzzleFocus : MonoBehaviour
+public class PuzzleFocus : MonoBehaviour, IPauseBlocker
 {
     private enum State { Idle, Entering, Focused, Exiting }
 
