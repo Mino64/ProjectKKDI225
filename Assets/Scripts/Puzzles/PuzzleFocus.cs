@@ -23,6 +23,7 @@ public class PuzzleFocus : MonoBehaviour
 
     public Camera Cam       => _camera;
     public bool   IsFocused => _state == State.Focused;
+    public bool BlocksPause => _state != State.Idle;
 
     public event Action OnFocusEntered;
     public event Action OnFocusExited;

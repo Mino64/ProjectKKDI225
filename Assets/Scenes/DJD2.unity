@@ -4229,6 +4229,7 @@ MonoBehaviour:
   _maxClickDistance: 10
   _sceneIndex: 2
   _delay: 0
+  _loader: {fileID: 1645706810}
 --- !u!65 &529375120
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7229,6 +7230,8 @@ MonoBehaviour:
   <interactActionName>k__BackingField: Interact
   <inventoryActionName>k__BackingField: Inventory
   <selectSlotActionNamePrefix>k__BackingField: Slot
+  _scrollAction: {fileID: 6240969308177333660, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  _invertScroll: 0
 --- !u!4 &936515375
 Transform:
   m_ObjectHideFlags: 0
@@ -13974,6 +13977,52 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 4.2319245, y: 2.7106743, z: 0.2305861}
   m_Center: {x: -0.0000019073486, y: -0.0000019073486, z: 0}
+--- !u!1 &1645706809
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1645706811}
+  - component: {fileID: 1645706810}
+  m_Layer: 0
+  m_Name: SceneLoader
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1645706810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1645706809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 921d876433d8fbc2986533e01e3b04aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
+  _destroyBeforeLoad:
+  - {fileID: 1207218985}
+--- !u!4 &1645706811
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1645706809}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 12.59852, y: 16.81967, z: 1.30787}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1648586841 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: eb131538cfe639b48b5018b0330199f8, type: 3}
@@ -26122,6 +26171,7 @@ MeshCollider:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 1645706811}
   - {fileID: 282457358}
   - {fileID: 1887006507}
   - {fileID: 1207218987}

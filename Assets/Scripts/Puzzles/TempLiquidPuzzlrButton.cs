@@ -7,22 +7,23 @@ using UnityEngine.SceneManagement;
 [RequireComponent(typeof(Collider))]
 public class TempLiquidPuzzlrButton : MonoBehaviour
 {
-    [SerializeField] private PuzzleFocus            _focus;
-    [SerializeField] private InputActionReference   _clickAction;
-    [SerializeField] private InputActionReference   _pointAction;
-    [SerializeField] private LayerMask              _clickMask = ~0;
-    [SerializeField] private float                  _maxClickDistance = 10f;
-    [SerializeField] private int                    _sceneIndex = 2;
-    [SerializeField] private float                  _delay = 1f;
+    [SerializeField] private PuzzleFocus _focus;
+    [SerializeField] private InputActionReference _clickAction;
+    [SerializeField] private InputActionReference _pointAction;
+    [SerializeField] private LayerMask _clickMask = ~0;
+    [SerializeField] private float _maxClickDistance = 10f;
+    [SerializeField] private int _sceneIndex = 2;
+    [SerializeField] private float _delay = 1f;
+    [SerializeField] private SceneLoader _loader;
 
-    private Collider    _collider;
-    private bool        _isUnlocked;
-    private bool        _isLoading;
+    private Collider _collider;
+    private bool _isUnlocked;
+    private bool _isLoading;
 
     private void Awake()
     {
-        _collider           = GetComponent<Collider>();
-        _collider.enabled   = false;
+        _collider = GetComponent<Collider>();
+        _collider.enabled = false;
     }
 
     private void Update()
@@ -33,8 +34,8 @@ public class TempLiquidPuzzlrButton : MonoBehaviour
 
     public void Unlock()
     {
-        _isUnlocked         = true;
-        _collider.enabled   = true;
+        _isUnlocked = true;
+        _collider.enabled = true;
     }
 
     private void TryClick()
@@ -54,10 +55,7 @@ public class TempLiquidPuzzlrButton : MonoBehaviour
 
         yield return new WaitForSeconds(_delay);
 
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible   = true;
-
-        SceneManager.LoadScene(_sceneIndex);
+        _loader.Load(_sceneIndex);
     }
 
 }
