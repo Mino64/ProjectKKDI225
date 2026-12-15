@@ -1,7 +1,6 @@
 using System;
 using UnityEngine;
 
-[RequireComponent(typeof(Interactive))]
 public class ChoiceOption : MonoBehaviour
 {
     [SerializeField] private PowerSwap[]    _swaps;
@@ -11,19 +10,26 @@ public class ChoiceOption : MonoBehaviour
 
     public event Action<ChoiceOption> OnChosen;
 
-    private void Awake()
+    void Awake()
     {
-        _interactive = GetComponent<Interactive>();
+        TryGetComponent(out _interactive);
     }
 
-    private void Start()
+    void Start()
     {
-        _interactive.OnInteract += HandleInteract;
+        if (_interactive != null)
+            _interactive.OnInteract += Choose;
     }
 
-    private void OnDestroy()
+    void OnDestroy()
     {
-        _interactive.OnInteract -= HandleInteract;
+        if (_interactive != null)
+            _interactive.OnInteract -= Choose;
+    }
+
+    public void Choose()
+    {
+        OnChosen?.Invoke(this);
     }
 
     public void Apply(bool active)
@@ -38,11 +44,6 @@ public class ChoiceOption : MonoBehaviour
             else if (!active && unlock.isEnabled)
                 unlock.Disable();
         }
-    }
-
-    private void HandleInteract()
-    {
-        OnChosen?.Invoke(this);
     }
 
 }
