@@ -24,6 +24,6 @@ MonoBehaviour:
   requirements: []
   wrongRequirements: []
   interactionMessages:
-  - Inspect the puzzle
+  - Inspect
   requirementsFeedback: No power detected.
   interactionFeedback: 

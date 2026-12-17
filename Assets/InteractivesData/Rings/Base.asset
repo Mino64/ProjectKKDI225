@@ -27,6 +27,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 9055d3760eb0669438811c8529f5264e, type: 2}
   wrongRequirements: []
   interactionMessages:
-  - Place item
+  - Place
   requirementsFeedback: This Item doesn't fit
   interactionFeedback: 
