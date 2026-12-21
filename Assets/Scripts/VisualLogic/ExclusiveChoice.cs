@@ -6,18 +6,24 @@ public class ExclusiveChoice : MonoBehaviour
 
     private ChoiceOption _current;
 
-    private void Start()
+    void Start()
     {
         foreach (ChoiceOption option in _options)
-            option.OnChosen += HandleChosen;
+        {
+            option.OnChosen     += HandleChosen;
+            option.OnReleased   += HandleReleased;
+        }
     }
 
-    private void OnDestroy()
+    void OnDestroy()
     {
         foreach (ChoiceOption option in _options)
         {
             if (option != null)
-                option.OnChosen -= HandleChosen;
+            {
+                option.OnChosen     -= HandleChosen;
+                option.OnReleased   -= HandleReleased;
+            }
         }
     }
 
@@ -31,6 +37,15 @@ public class ExclusiveChoice : MonoBehaviour
 
         _current = option;
         _current.Apply(true);
+    }
+
+    private void HandleReleased(ChoiceOption option)
+    {
+        if (option != _current)
+            return;
+
+        _current.Apply(false);
+        _current = null;
     }
 
 }

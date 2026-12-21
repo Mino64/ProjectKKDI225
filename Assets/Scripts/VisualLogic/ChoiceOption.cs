@@ -3,12 +3,13 @@ using UnityEngine;
 
 public class ChoiceOption : MonoBehaviour
 {
-    [SerializeField] private PowerSwap[]    _swaps;
-    [SerializeField] private Interactive[]  _unlocks;
+    [SerializeField] private PowerSwap[] _swaps;
+    [SerializeField] private Interactive[] _unlocks;
 
     private Interactive _interactive;
 
     public event Action<ChoiceOption> OnChosen;
+    public event Action<ChoiceOption> OnReleased;
 
     void Awake()
     {
@@ -30,6 +31,10 @@ public class ChoiceOption : MonoBehaviour
     public void Choose()
     {
         OnChosen?.Invoke(this);
+    }
+    public void Release()
+    {
+        OnReleased?.Invoke(this);
     }
 
     public void Apply(bool active)
