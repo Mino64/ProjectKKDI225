@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2da79969b3ffb2c4f8817f9c07bf0d0c, type: 3}
   m_Name: InspectLiquids
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveData
-  isEnabled: 0
+  isEnabled: 1
   type: 1
   inventoryName: 
   inventoryIcon: {fileID: 0}
@@ -21,7 +21,8 @@ MonoBehaviour:
   keepAfterUse: 0
   singleInteraction: 0
   autoInteract: 0
-  requirements: []
+  requirements:
+  - {fileID: 11400000, guid: 4daa848f75c043915b56b80ddbfdbf9b, type: 2}
   wrongRequirements: []
   interactionMessages:
   - 'Inspect '
