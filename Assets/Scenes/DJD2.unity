@@ -9240,7 +9240,7 @@ Transform:
   m_GameObject: {fileID: 855789929}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.4168708, z: -0, w: 0.90896577}
-  m_LocalPosition: {x: 11.64, y: 2.046, z: -2.23}
+  m_LocalPosition: {x: 9.88, y: 2.046, z: -3.05}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -25072,7 +25072,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8989550870125066556}
-  m_Enabled: 1
+  m_Enabled: 0
 --- !u!1 &163851379983453535
 GameObject:
   m_ObjectHideFlags: 0
