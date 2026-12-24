@@ -5816,6 +5816,10 @@ PrefabInstance:
       value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: -6763858364670572316, guid: 80988a795802bee4eb41977b99c1f845, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -6763858364670572316, guid: 80988a795802bee4eb41977b99c1f845, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -5852,8 +5856,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: c02e712fe8fa0864dba2210569c50b62, type: 2}
     - target: {fileID: 8009987137999418058, guid: 80988a795802bee4eb41977b99c1f845, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8009987137999418058, guid: 80988a795802bee4eb41977b99c1f845, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8485173162082002552, guid: 80988a795802bee4eb41977b99c1f845, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8485173162082002552, guid: 80988a795802bee4eb41977b99c1f845, type: 3}
       propertyPath: m_StaticEditorFlags
