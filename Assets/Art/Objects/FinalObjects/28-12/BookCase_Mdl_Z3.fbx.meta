@@ -3,7 +3,17 @@ guid: abfc94768c3c8ca4e8c39b1b55e8a235
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BookCase_BarsMaterial
+    second: {fileID: 2100000, guid: 2a569c750fd904b46b97fa31b5ffaebc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BookCase_ShelfMaterial
+    second: {fileID: 2100000, guid: eda4a6782f536b546bed5f8dedbaafbb, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

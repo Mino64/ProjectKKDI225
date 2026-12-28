@@ -3,7 +3,12 @@ guid: 4503d844412ee2b4684c1ca499311328
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Big_Jar_Mat
+    second: {fileID: 2100000, guid: 107c589e135c01d4aa49dbf7600149ee, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

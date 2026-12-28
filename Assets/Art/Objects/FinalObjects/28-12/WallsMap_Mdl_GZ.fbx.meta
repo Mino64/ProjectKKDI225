@@ -3,7 +3,17 @@ guid: b19f4ac17927ed341a530ecadb69320b
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: WallsMap_Material
+    second: {fileID: 2100000, guid: 830b2397ff114a347941dafa71fa64cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: WallsMap_WindowMaterial
+    second: {fileID: 2100000, guid: 2bd6f50f461a426498fc83e17542b293, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

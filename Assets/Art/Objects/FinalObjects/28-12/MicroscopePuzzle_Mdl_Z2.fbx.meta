@@ -3,7 +3,32 @@ guid: d3b8c10a7c9fc7948b346f7e6b7502a6
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MicroscopePuzzle_BodyMaterial
+    second: {fileID: 2100000, guid: 38adb9d15da00f848aebcff617474843, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MicroscopePuzzle_Button1Material
+    second: {fileID: 2100000, guid: e233877f0d744d94793a09fd2c5fcf6a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MicroscopePuzzle_Button2Material
+    second: {fileID: 2100000, guid: c1c8d18421e5d004ea2429dccec91511, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MicroscopePuzzle_Button3Material
+    second: {fileID: 2100000, guid: e6edb9c0f6046a041b3c2963521a236a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MicroscopePuzzle_TubeMaterial
+    second: {fileID: 2100000, guid: 62bd994af25b2bc42869c4d43cc223cf, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

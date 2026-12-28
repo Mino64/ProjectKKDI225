@@ -3,7 +3,12 @@ guid: f88c958de38a54f4f9f87db6e34b2f14
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BaseTreeMat
+    second: {fileID: 2100000, guid: 37991e9daa0a4be46992b28cf6d4721e, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

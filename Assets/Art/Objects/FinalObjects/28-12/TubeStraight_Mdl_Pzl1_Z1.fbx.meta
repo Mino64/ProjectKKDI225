@@ -3,7 +3,12 @@ guid: 11c9fa9ce05bed74ba336b4be73b82de
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tube_Straight_Material
+    second: {fileID: 2100000, guid: 7d86f296ca3292b449af1c05590c7c2d, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

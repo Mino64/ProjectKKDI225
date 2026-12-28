@@ -3,7 +3,12 @@ guid: d3588994d663aad4f888011d3887efdc
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SyringeBaseMat
+    second: {fileID: 2100000, guid: af8702f2205c89c49967697a5b2a4761, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
