@@ -3,7 +3,12 @@ guid: 9a4d8e6650e93f841842bd1b74a39550
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BigPipe_RingUpMaterial
+    second: {fileID: 2100000, guid: 05641c3e2ae17144db1e4762bcd8c469, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

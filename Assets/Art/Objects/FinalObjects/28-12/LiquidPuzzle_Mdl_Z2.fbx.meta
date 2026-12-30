@@ -3,7 +3,37 @@ guid: fbc67038bf12e4341a0f2f70366c08b9
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.008
+    second: {fileID: 2100000, guid: a40f36997f1030542969aef1f3f04bfe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SapSeparatorPaperMaterial
+    second: {fileID: 2100000, guid: 2270ec2259f25bb4aba030f10a69a5b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SapSeparator_BodyMaterial
+    second: {fileID: 2100000, guid: 2cf785e44471ce844bf2147e278126b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SapSeparator_ButtonsMaterial
+    second: {fileID: 2100000, guid: 7e2fc3f8dd8a6324084316e2011a7a03, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SapSeparator_GlassMaterial
+    second: {fileID: 2100000, guid: 860af9aa5d852574790e59e4e12ace1b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SapSeparator_MetalMaterial
+    second: {fileID: 2100000, guid: 5193410f16b6b6d478838409634ad6c5, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
