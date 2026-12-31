@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveData
   isEnabled: 1
   type: 0
-  inventoryName: Large Ring
-  inventoryIcon: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  inventoryName: Ring
+  inventoryIcon: {fileID: 7394079183429938683, guid: d1af9f664b95b2cabb68561f049f87a3, type: 3}
   pickFeedback: 
   wrongTargetFeedback: 
   keepAfterUse: 0

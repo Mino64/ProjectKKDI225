@@ -26,5 +26,5 @@ MonoBehaviour:
   wrongRequirements: []
   interactionMessages:
   - Push
-  requirementsFeedback: It needs power.
+  requirementsFeedback: No power detected.
   interactionFeedback: 

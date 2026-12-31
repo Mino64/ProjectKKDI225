@@ -25,6 +25,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: f4ba728793e367e97aad3378ba637257, type: 2}
   wrongRequirements: []
   interactionMessages:
-  - Look
+  - Inspect
   requirementsFeedback: Needs to be opened.
   interactionFeedback: 

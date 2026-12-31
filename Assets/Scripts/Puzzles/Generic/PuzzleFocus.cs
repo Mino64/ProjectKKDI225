@@ -20,6 +20,7 @@ public class PuzzleFocus : MonoBehaviour, IPauseBlocker
     private Vector3     _savedLocalPosition;
     private Quaternion  _savedLocalRotation;
     private State       _state;
+    private bool        _isLocked;
 
     public Camera Cam       => _camera;
     public bool   IsFocused => _state == State.Focused;
@@ -47,6 +48,11 @@ public class PuzzleFocus : MonoBehaviour, IPauseBlocker
     {
         if (_state == State.Focused && _exitAction.action.WasPressedThisFrame())
             Exit();
+    }
+
+    public void Lock()
+    {
+        _isLocked = true;
     }
 
     private void Enter()
@@ -101,7 +107,9 @@ public class PuzzleFocus : MonoBehaviour, IPauseBlocker
         yield return MoveCamera(targetPos, targetRot);
 
         _movement.enabled = true;
-        _trigger.Enable();
+
+        if (!_isLocked)
+            _trigger.Enable();
 
         _state = State.Idle;
     }

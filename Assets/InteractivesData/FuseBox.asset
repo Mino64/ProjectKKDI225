@@ -25,6 +25,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5cd680213f8dd7148817f9e58c74a043, type: 2}
   wrongRequirements: []
   interactionMessages:
-  - Look
-  requirementsFeedback: It's missing a Fuse.
+  - Inspect
+  requirementsFeedback: Missing energy source.
   interactionFeedback: Fuse plugged.

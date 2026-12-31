@@ -16,7 +16,7 @@ MonoBehaviour:
   type: 0
   inventoryName: Syringe
   inventoryIcon: {fileID: 3485184536122157715, guid: 21e14dcd1632654439a8b871edd835ce, type: 3}
-  pickFeedback: It's quite fragile.
+  pickFeedback: Syringe like object collected.
   wrongTargetFeedback: 
   keepAfterUse: 0
   singleInteraction: 1
@@ -24,6 +24,6 @@ MonoBehaviour:
   requirements: []
   wrongRequirements: []
   interactionMessages:
-  - Plug Syringe
+  - Plug
   requirementsFeedback: 
   interactionFeedback: 

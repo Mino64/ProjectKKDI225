@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2da79969b3ffb2c4f8817f9c07bf0d0c, type: 3}
-  m_Name: ButtonSyringe
+  m_Name: FinalBottle
   m_EditorClassIdentifier: Assembly-CSharp::InteractiveData
-  isEnabled: 1
+  isEnabled: 0
   type: 1
   inventoryName: 
   inventoryIcon: {fileID: 0}
@@ -21,10 +21,9 @@ MonoBehaviour:
   keepAfterUse: 0
   singleInteraction: 1
   autoInteract: 0
-  requirements:
-  - {fileID: 11400000, guid: 3db8db41717b1355db381ba345819411, type: 2}
+  requirements: []
   wrongRequirements: []
   interactionMessages:
-  - Push
-  requirementsFeedback: no power
-  interactionFeedback: Button Pressed
+  - Grab Bottle.
+  requirementsFeedback: 
+  interactionFeedback: 
