@@ -31604,6 +31604,7 @@ GameObject:
   - component: {fileID: 1684662477}
   - component: {fileID: 1684662476}
   - component: {fileID: 1684662478}
+  - component: {fileID: 1684662479}
   m_Layer: 0
   m_Name: Porta (1)
   m_TagString: Untagged
@@ -31669,6 +31670,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _interactiveData: {fileID: 11400000, guid: f4c706aa10035eacca4d827c0e03f213, type: 2}
+--- !u!65 &1684662479
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1684662475}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 6.8, y: 9.27, z: 1}
+  m_Center: {x: 85.54, y: 5.23, z: 31.5}
 --- !u!1 &1685249774
 GameObject:
   m_ObjectHideFlags: 0
