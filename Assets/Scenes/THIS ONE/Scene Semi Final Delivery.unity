@@ -7795,6 +7795,10 @@ PrefabInstance:
       value: amulet04Ground_Mdl_Dec_Z2
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: f776397af2235bb4e9fa49b920f5a13e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f776397af2235bb4e9fa49b920f5a13e, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -12730,6 +12734,10 @@ PrefabInstance:
       value: pedrinhas2_Mdl_Dec_GZ
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0c9f8cc37c0e75547845c66c3aef003b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0c9f8cc37c0e75547845c66c3aef003b, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -13504,7 +13512,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f93349c30fed8cb4aa93904f5725bca2, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.7119999
+      value: -0.7560005
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f93349c30fed8cb4aa93904f5725bca2, type: 3}
       propertyPath: m_LocalPosition.z
@@ -15068,6 +15076,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: a7993ec0151fdf741968dca5832e2fda, type: 3}
       propertyPath: m_Name
       value: amulet02_Mdl_Dec_Z2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a7993ec0151fdf741968dca5832e2fda, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: a7993ec0151fdf741968dca5832e2fda, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -16732,7 +16744,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 7d8b3256c82852147902cb0e4044a755, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.3967886
+      value: 4.593
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7d8b3256c82852147902cb0e4044a755, type: 3}
       propertyPath: m_LocalPosition.y
@@ -16740,11 +16752,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7d8b3256c82852147902cb0e4044a755, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.978947
+      value: -5.479
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7d8b3256c82852147902cb0e4044a755, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.5879517
+      value: 0.5725611
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7d8b3256c82852147902cb0e4044a755, type: 3}
       propertyPath: m_LocalRotation.x
@@ -16752,7 +16764,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7d8b3256c82852147902cb0e4044a755, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.80889606
+      value: 0.81986207
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7d8b3256c82852147902cb0e4044a755, type: 3}
       propertyPath: m_LocalRotation.z
@@ -16764,7 +16776,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7d8b3256c82852147902cb0e4044a755, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 107.976
+      value: 110.142
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7d8b3256c82852147902cb0e4044a755, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -21207,6 +21219,10 @@ PrefabInstance:
       value: tralhasMesa_Mdl_Dec_Z2
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 1e6d2ed62e9cbfe4cacf5eb53987261d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 1e6d2ed62e9cbfe4cacf5eb53987261d, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -23212,6 +23228,10 @@ PrefabInstance:
       value: pedrinhas1_Mdl_Dec_GZ
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 82862a37ce1775949a3bb463d6d2596b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 82862a37ce1775949a3bb463d6d2596b, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -24000,7 +24020,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f93349c30fed8cb4aa93904f5725bca2, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.7119999
+      value: -0.756
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f93349c30fed8cb4aa93904f5725bca2, type: 3}
       propertyPath: m_LocalPosition.z
@@ -24542,6 +24562,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: ef1b4c961a35d604e9174f5d65ca24b4, type: 3}
       propertyPath: m_Name
       value: amulet05_Mdl_Dec_Z2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ef1b4c961a35d604e9174f5d65ca24b4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: ef1b4c961a35d604e9174f5d65ca24b4, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -25982,7 +26006,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f93349c30fed8cb4aa93904f5725bca2, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.7119999
+      value: -0.7560005
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f93349c30fed8cb4aa93904f5725bca2, type: 3}
       propertyPath: m_LocalPosition.z
@@ -26422,12 +26446,20 @@ PrefabInstance:
       value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: -2587317845583846997, guid: 0a04016234a2b2a4bb7de3780278d5d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -2587317845583846997, guid: 0a04016234a2b2a4bb7de3780278d5d4, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0a04016234a2b2a4bb7de3780278d5d4, type: 3}
       propertyPath: m_Name
       value: amulet07_Mdl_Dec_Z2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0a04016234a2b2a4bb7de3780278d5d4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 0a04016234a2b2a4bb7de3780278d5d4, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -26829,7 +26861,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7b1aa07a4ca307c45b3f54f0ad156ae7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.6956997
+      value: -0.748
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7b1aa07a4ca307c45b3f54f0ad156ae7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -27242,15 +27274,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: d4dad82000615424c83291d59b394b78, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.156
+      value: -2.776
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4dad82000615424c83291d59b394b78, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.15800095
+      value: 0.213
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4dad82000615424c83291d59b394b78, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.5257711
+      value: -3.532
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4dad82000615424c83291d59b394b78, type: 3}
       propertyPath: m_LocalRotation.w
@@ -28283,31 +28315,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 18.24644
+      value: 18.211
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.30130005
+      value: 0.15999985
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -2.8782997
+      value: -2.866
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.5648448
+      value: 0.5556515
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.000000012098453
+      value: 0.000000012299718
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.8251972
+      value: 0.8314154
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.00000001820162
+      value: 0.000000018066224
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -28315,7 +28347,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 111.217
+      value: 112.489
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -31122,6 +31154,10 @@ PrefabInstance:
       value: amulet06_Mdl_Dec_Z2 (1)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: f96b3f2b9f44e9643b758fd75bcefaf4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f96b3f2b9f44e9643b758fd75bcefaf4, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -32710,31 +32746,31 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 17.873442
+      value: 17.844421
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.3402996
+      value: 0.1989994
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -2.5932996
+      value: -2.572791
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.84222007
+      value: 0.84815186
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.000000018565984
+      value: 0.000000018436861
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.53913385
+      value: -0.52975315
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.000000011531512
+      value: -0.000000011736857
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -32742,7 +32778,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -65.249
+      value: -63.978
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5db7285ce44c22847b471bb4aa25f08a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -38537,6 +38573,10 @@ PrefabInstance:
       value: wire2m_Mdl_Dec_GZ (1)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: eb131538cfe639b48b5018b0330199f8, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: eb131538cfe639b48b5018b0330199f8, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -38740,7 +38780,7 @@ Transform:
   m_GameObject: {fileID: 2068134195}
   serializedVersion: 2
   m_LocalRotation: {x: -0.000000024722226, y: -0.030953582, z: 0.000000040362313, w: 0.99952084}
-  m_LocalPosition: {x: 12.906, y: 2.913, z: -0.0856}
+  m_LocalPosition: {x: 12.906, y: 2.854, z: -0.0856}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -39523,6 +39563,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f96b3f2b9f44e9643b758fd75bcefaf4, type: 3}
       propertyPath: m_Name
       value: amulet06_Mdl_Dec_Z2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: f96b3f2b9f44e9643b758fd75bcefaf4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: f96b3f2b9f44e9643b758fd75bcefaf4, type: 3}
       propertyPath: m_StaticEditorFlags
