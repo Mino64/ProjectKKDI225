@@ -7,22 +7,22 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: SapExtractor_BodyMaterial
+      name: SapExtractor_BodyMaterial.001
     second: {fileID: 2100000, guid: f943f4dfcd897e648b6857dffe9d5272, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: SapExtractor_GlassMaterial
+      name: SapExtractor_GlassMaterial.001
     second: {fileID: 2100000, guid: 7a94976473ce38e41bd4c460d1be8f19, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: SapExtractor_GoldenMaterial
+      name: SapExtractor_GoldenMaterial.001
     second: {fileID: 2100000, guid: 6094805d0ebc6e542843e5bfc780a48b, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: SapExtractor_MetalicMaterial
+      name: SapExtractor_MetalicMaterial.001
     second: {fileID: 2100000, guid: bc3d53268e9a09346bb9e5f826e50878, type: 2}
   materials:
     materialImportMode: 2

@@ -7,13 +7,13 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: UV_Checker.001
-    second: {fileID: 2100000, guid: 69c5371b354562f4b9cf1b3ecfe72d31, type: 2}
+      name: UV_Checker.003
+    second: {fileID: 2100000, guid: e42f8f725258d224e952c1cbfe9949da, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: UV_Checker.002
-    second: {fileID: 2100000, guid: 2625367b7202c1b43a07f0321318211c, type: 2}
+      name: UV_Checker.004
+    second: {fileID: 2100000, guid: 07557fcda96350d4cb661f1ecc89554f, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
